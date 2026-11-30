@@ -1,5 +1,5 @@
 // Naikkan nomor versi setiap kali berkas aplikasi diperbarui.
-const VERSION = 'dft-pwa-v3';
+const VERSION = 'dft-pwa-v4';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => {
